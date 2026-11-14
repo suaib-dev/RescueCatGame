@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none">
+  <defs>
+    <linearGradient id="catGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF9F43" />
+      <stop offset="100%" stop-color="#FF5252" />
+    </linearGradient>
+    <linearGradient id="badgeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#48DBFB" />
+      <stop offset="100%" stop-color="#0ABDE3" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000" flood-opacity="0.15" />
+    </filter>
+  </defs>
+
+  <!-- Background Circle -->
+  <circle cx="60" cy="60" r="56" fill="url(#catGrad)" filter="url(#shadow)" />
+
+  <!-- Inner border glow -->
+  <circle cx="60" cy="60" r="52" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="3" fill="none" />
+
+  <!-- Cat Ears -->
+  <polygon points="32,24 44,52 24,46" fill="#F368E0" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="88,24 96,46 76,52" fill="#F368E0" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="34,30 42,48 28,44" fill="#FF9FF3" />
+  <polygon points="86,30 92,44 78,48" fill="#FF9FF3" />
+
+  <!-- Cat Head -->
+  <circle cx="60" cy="62" r="32" fill="#FFFFFF" />
+
+  <!-- Eyes -->
+  <ellipse cx="48" cy="58" rx="4.5" ry="6" fill="#222F3E" />
+  <ellipse cx="72" cy="58" rx="4.5" ry="6" fill="#222F3E" />
+  <circle cx="46.5" cy="56" r="2" fill="#FFFFFF" />
+  <circle cx="70.5" cy="56" r="2" fill="#FFFFFF" />
+
+  <!-- Nose & Mouth -->
+  <polygon points="60,67 56,64 64,64" fill="#FF6B6B" />
+  <path d="M 54 70 Q 60 75 60 69 Q 60 75 66 70" stroke="#222F3E" stroke-width="2" stroke-linecap="round" fill="none" />
+
+  <!-- Whiskers -->
+  <line x1="28" y1="62" x2="42" y2="64" stroke="#222F3E" stroke-width="2" stroke-linecap="round" />
+  <line x1="26" y1="69" x2="40" y2="69" stroke="#222F3E" stroke-width="2" stroke-linecap="round" />
+  <line x1="92" y1="62" x2="78" y2="64" stroke="#222F3E" stroke-width="2" stroke-linecap="round" />
+  <line x1="94" y1="69" x2="80" y2="69" stroke="#222F3E" stroke-width="2" stroke-linecap="round" />
+
+  <!-- Rescue Hero Cape / Badge -->
+  <circle cx="60" cy="88" r="14" fill="url(#badgeGrad)" stroke="#FFFFFF" stroke-width="2.5" />
+  <!-- Medical/Rescue Cross inside badge -->
+  <rect x="58" y="80" width="4" height="16" rx="1.5" fill="#FFFFFF" />
+  <rect x="52" y="86" width="16" height="4" rx="1.5" fill="#FFFFFF" />
+</svg>

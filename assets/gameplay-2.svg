@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" width="360" height="640">
+  <defs>
+    <linearGradient id="screenBg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="50%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#334155" />
+    </linearGradient>
+    <linearGradient id="goldStar" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDE047" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+  </defs>
+
+  <!-- Phone Mockup Frame -->
+  <rect x="0" y="0" width="360" height="640" rx="36" fill="#0F172A" />
+  <rect x="8" y="8" width="344" height="624" rx="28" fill="url(#screenBg2)" />
+
+  <!-- Notch -->
+  <rect x="130" y="16" width="100" height="18" rx="9" fill="#0F172A" />
+
+  <!-- Confetti Elements -->
+  <rect x="50" y="100" width="8" height="16" rx="2" fill="#F43F5E" transform="rotate(25 50 100)" />
+  <rect x="300" y="90" width="8" height="16" rx="2" fill="#3B82F6" transform="rotate(-30 300 90)" />
+  <rect x="80" y="160" width="10" height="10" rx="2" fill="#10B981" transform="rotate(15 80 160)" />
+  <rect x="280" y="170" width="10" height="10" rx="2" fill="#F59E0B" transform="rotate(-45 280 170)" />
+  <circle cx="160" cy="80" r="4" fill="#A855F7" />
+  <circle cx="210" cy="95" r="5" fill="#EC4899" />
+
+  <!-- Victory Dialog Box -->
+  <rect x="30" y="130" width="300" height="390" rx="28" fill="#1E1B4B" stroke="#6366F1" stroke-width="2" />
+  
+  <!-- Banner Title -->
+  <path d="M 60 110 L 300 110 L 280 155 L 80 155 Z" fill="#EF4444" />
+  <text x="180" y="140" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="20" font-weight="900" letter-spacing="1">CAT RESCUED!</text>
+
+  <!-- 3 Stars -->
+  <!-- Star Left -->
+  <polygon points="120,180 125,195 140,195 128,205 132,220 120,210 108,220 112,205 100,195 115,195" fill="url(#goldStar)" />
+  <!-- Star Center (Big) -->
+  <polygon points="180,165 186,185 206,185 190,198 196,218 180,205 164,218 170,198 154,185 174,185" fill="url(#goldStar)" />
+  <!-- Star Right -->
+  <polygon points="240,180 245,195 260,195 248,205 252,220 240,210 228,220 232,205 220,195 235,195" fill="url(#goldStar)" />
+
+  <!-- Happy Cat Mascot -->
+  <g transform="translate(140, 240)">
+    <circle cx="40" cy="40" r="38" fill="#F97316" />
+    <polygon points="16,18 25,2 35,20" fill="#EA580C" />
+    <polygon points="64,18 55,2 45,20" fill="#EA580C" />
+    <ellipse cx="28" cy="36" rx="5" ry="6" fill="#1E293B" />
+    <ellipse cx="52" cy="36" rx="5" ry="6" fill="#1E293B" />
+    <circle cx="27" cy="34" r="2" fill="#FFF" />
+    <circle cx="51" cy="34" r="2" fill="#FFF" />
+    <polygon points="40,43 35,39 45,39" fill="#F43F5E" />
+    <path d="M 32 47 Q 40 55 48 47" stroke="#1E293B" stroke-width="2.5" fill="none" />
+    <!-- Happy blush -->
+    <ellipse cx="20" cy="44" rx="5" ry="2.5" fill="#F472B6" opacity="0.6" />
+    <ellipse cx="60" cy="44" rx="5" ry="2.5" fill="#F472B6" opacity="0.6" />
+  </g>
+
+  <!-- Reward Badge -->
+  <rect x="75" y="350" width="210" height="48" rx="24" fill="#0F172A" stroke="#334155" />
+  <circle cx="105" cy="374" r="14" fill="#F59E0B" />
+  <text x="105" y="380" text-anchor="middle" fill="#78350F" font-family="sans-serif" font-size="14" font-weight="900">$</text>
+  <text x="175" y="380" text-anchor="middle" fill="#FDE047" font-family="sans-serif" font-size="18" font-weight="bold">+250 Coins</text>
+
+  <!-- Button: Next Level -->
+  <rect x="60" y="430" width="240" height="52" rx="26" fill="#10B981" />
+  <text x="180" y="463" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="18" font-weight="bold">NEXT LEVEL</text>
+
+  <!-- Home Icon -->
+  <circle cx="180" cy="565" r="24" fill="#334155" />
+  <path d="M 170 568 L 180 558 L 190 568 L 190 575 L 170 575 Z" fill="#FFFFFF" />
+</svg>

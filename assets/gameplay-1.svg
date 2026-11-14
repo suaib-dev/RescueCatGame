@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" width="360" height="640">
+  <defs>
+    <linearGradient id="screenBg1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E1B4B" />
+      <stop offset="50%" stop-color="#312E81" />
+      <stop offset="100%" stop-color="#4338CA" />
+    </linearGradient>
+    <linearGradient id="pinGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+  </defs>
+
+  <!-- Phone Mockup Frame -->
+  <rect x="0" y="0" width="360" height="640" rx="36" fill="#0F172A" />
+  <rect x="8" y="8" width="344" height="624" rx="28" fill="url(#screenBg1)" />
+
+  <!-- Top Status bar -->
+  <rect x="130" y="16" width="100" height="18" rx="9" fill="#0F172A" />
+  
+  <!-- In-game Header -->
+  <rect x="25" y="48" width="110" height="34" rx="17" fill="#1E293B" opacity="0.8" />
+  <circle cx="42" cy="65" r="12" fill="#F59E0B" />
+  <text x="62" y="70" fill="#FFFFFF" font-family="sans-serif" font-size="13" font-weight="bold">Level 12</text>
+
+  <rect x="225" y="48" width="110" height="34" rx="17" fill="#1E293B" opacity="0.8" />
+  <circle cx="242" cy="65" r="12" fill="#EC4899" />
+  <text x="262" y="70" fill="#FFFFFF" font-family="sans-serif" font-size="13" font-weight="bold">3 Lives</text>
+
+  <!-- Objective Title -->
+  <text x="180" y="115" text-anchor="middle" fill="#FDE047" font-family="sans-serif" font-size="16" font-weight="bold">Save The Trapped Kitten!</text>
+
+  <!-- Puzzle Chamber / Obstacles -->
+  <rect x="40" y="140" width="280" height="380" rx="20" fill="#0F172A" opacity="0.7" stroke="#6366F1" stroke-width="2" />
+  
+  <!-- Pins / Puzzle Mechanism -->
+  <!-- Pin 1 (Gold rod with handle) -->
+  <rect x="60" y="240" width="220" height="14" rx="7" fill="url(#pinGrad)" stroke="#FEF08A" stroke-width="1.5" />
+  <circle cx="55" cy="247" r="16" fill="#F59E0B" stroke="#FFF" stroke-width="2" />
+  <circle cx="55" cy="247" r="7" fill="#FFF" />
+
+  <!-- Pin 2 -->
+  <rect x="100" y="340" width="180" height="14" rx="7" fill="url(#pinGrad)" stroke="#FEF08A" stroke-width="1.5" />
+  <circle cx="285" cy="347" r="16" fill="#F59E0B" stroke="#FFF" stroke-width="2" />
+  <circle cx="285" cy="347" r="7" fill="#FFF" />
+
+  <!-- Trapped kitten at top -->
+  <g transform="translate(155, 175)">
+    <circle cx="25" cy="25" r="24" fill="#FB923C" />
+    <polygon points="10,12 18,3 24,14" fill="#EA580C" />
+    <polygon points="40,12 32,3 26,14" fill="#EA580C" />
+    <circle cx="18" cy="22" r="3.5" fill="#1E293B" />
+    <circle cx="32" cy="22" r="3.5" fill="#1E293B" />
+    <path d="M 21 30 Q 25 34 29 30" stroke="#1E293B" stroke-width="2" fill="none" />
+    <!-- Cry tear -->
+    <circle cx="35" cy="26" r="2" fill="#38BDF8" />
+  </g>
+
+  <!-- Fish treat reward at bottom -->
+  <g transform="translate(150, 440)">
+    <circle cx="30" cy="30" r="30" fill="#10B981" opacity="0.3" />
+    <path d="M 15 30 C 25 18 45 18 50 30 C 45 42 25 42 15 30 Z" fill="#34D399" />
+    <polygon points="15,30 5,20 5,40" fill="#10B981" />
+    <circle cx="42" cy="28" r="3" fill="#065F46" />
+  </g>
+
+  <!-- Interactive Swipe Hint / Hand -->
+  <g transform="translate(180, 245)">
+    <path d="M 0 0 L 40 0" stroke="#FFFFFF" stroke-width="4" stroke-dasharray="6,4" />
+    <polygon points="45,0 35,-6 35,6" fill="#FFFFFF" />
+  </g>
+
+  <!-- In-game Action Button -->
+  <rect x="50" y="550" width="260" height="50" rx="25" fill="#10B981" />
+  <text x="180" y="582" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="17" font-weight="bold">PULL THE PIN</text>
+</svg>

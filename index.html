@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rescue Cat Game - A thrilling, family-friendly mobile puzzle game. Rescue cute kittens, solve physics puzzles, and play 100% offline with zero server data collection.">
+  <meta name="keywords" content="Rescue Cat Game, Cat Puzzle, Mobile Game, Google Play, Android Puzzle, Offline Game, Privacy Friendly">
+  
+  <title>Rescue Cat Game - Playful Puzzle Adventure on Android</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+
+  <!-- Open Graph / Meta -->
+  <meta property="og:title" content="Rescue Cat Game - Fun Mobile Puzzle Adventure">
+  <meta property="og:description" content="Help save adorable cats across 100+ creative puzzle levels. Safe, fun, offline, and zero user data saved on any server.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/hero-cat.svg">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Ambient Background Glow -->
+  <div class="ambient-bg" aria-hidden="true"></div>
+
+  <!-- Site Navigation -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand" aria-label="Rescue Cat Game Homepage">
+        <img src="assets/logo.svg" alt="Rescue Cat Game Logo" width="40" height="40">
+        <span>Rescue Cat</span>
+      </a>
+
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        ☰
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="active">About</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#screenshots">Screenshots</a></li>
+        <li><a href="#specs">Game Specs</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+      </ul>
+
+      <div class="nav-cta">
+        <a href="#download" class="btn btn-primary btn-sm">Get Game</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section" id="about">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="badge-dot"></span>
+            <span>Now on Google Play • Android</span>
+          </div>
+
+          <h1 class="hero-title">
+            Save The Kittens in <span class="highlight">Rescue Cat</span>!
+          </h1>
+
+          <p class="hero-description">
+            Dive into a delightful, brain-tickling puzzle adventure! Pull the pins, dodge tricky traps, collect tasty treats, and guide trapped kittens to safety. Enjoy seamless <strong>100% offline play</strong> with complete peace of mind: <strong>no personal data is ever sent to or saved on any server</strong>.
+          </p>
+
+          <div class="hero-actions" id="download">
+            <a href="https://play.google.com/store" target="_blank" rel="noopener noreferrer" class="play-badge-link" aria-label="Download on Google Play">
+              <img src="assets/google-play-badge.svg" alt="Get it on Google Play" width="180" height="52">
+            </a>
+            <a href="privacy-policy.html" class="btn btn-secondary">
+              🛡️ Privacy Policy
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <h4>100+</h4>
+              <p>Challenging Levels</p>
+            </div>
+            <div class="stat-item">
+              <h4>100%</h4>
+              <p>Offline Gameplay</p>
+            </div>
+            <div class="stat-item">
+              <h4>0 Byte</h4>
+              <p>Server Data Saved</p>
+            </div>
+            <div class="stat-item">
+              <h4>★ 4.8</h4>
+              <p>Player Satisfaction</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-art-wrapper">
+            <img src="assets/hero-cat.svg" alt="Rescue Cat Game Hero Character" width="440" height="440">
+            <div class="floating-pill pill-1">
+              <span>🐾</span>
+              <span>100% Offline Friendly</span>
+            </div>
+            <div class="floating-pill pill-2">
+              <span>🔒</span>
+              <span>Zero Server Data Collection</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Key Features Section -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Game Highlights</span>
+          <h2 class="section-title">Everything You'll Love About Rescue Cat</h2>
+          <p class="section-subtitle">
+            Engineered for pure casual enjoyment, brain-teasing puzzles, and zero privacy worries.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon">🧩</div>
+            <h3>Clever Pin Puzzles</h3>
+            <p>
+              Remove the safety pins in the correct sequence to unleash water, neutralize hazards, and open safe escape pathways for trapped felines.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🐱</div>
+            <h3>Adopt & Collect Cats</h3>
+            <p>
+              Rescue dozens of unique kittens with hilarious personalities, custom skins, royal hats, and superhero outfits in your personal Cat Sanctuary.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">✈️</div>
+            <h3>True 100% Offline Play</h3>
+            <p>
+              Play anywhere, anytime — on airplanes, subways, or road trips without needing WiFi, cellular data, or annoying login requirements.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🛡️</div>
+            <h3>Zero Server Data Storage</h3>
+            <p>
+              Your privacy is fully protected. We do not operate external databases or servers that collect, track, or sell your personal information.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">👨‍👩‍👧‍👦</div>
+            <h3>Family & Kid Friendly</h3>
+            <p>
+              Clean, non-violent, cheerful art style suitable for players of all ages. Meets Google Play Families policy requirements.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">⚡</div>
+            <h3>Lightweight & Smooth</h3>
+            <p>
+              Fast loading times, buttery-smooth 60fps animations, and minimal battery consumption optimized for all Android devices.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gameplay Screenshots / Previews -->
+    <section class="section gallery-section" id="screenshots">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">In-Game Preview</span>
+          <h2 class="section-title">Sneak Peek Into The Adventure</h2>
+          <p class="section-subtitle">
+            Take a look at real gameplay scenes, puzzle chambers, and customizable cat characters.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="screen-card">
+            <img src="assets/gameplay-1.svg" alt="Rescue Cat Game - Pin Puzzle Mechanics" width="300" height="533" loading="lazy">
+            <h3>Pull The Pin Action</h3>
+            <p>Strategize your moves to guide water, drop food treats, and bypass dangerous obstacles.</p>
+          </div>
+
+          <div class="screen-card">
+            <img src="assets/gameplay-2.svg" alt="Rescue Cat Game - Victory and Star Rewards" width="300" height="533" loading="lazy">
+            <h3>Earn Stars & Rewards</h3>
+            <p>Clear stages with 3 stars, rack up bonus coins, and unlock new puzzle worlds.</p>
+          </div>
+
+          <div class="screen-card">
+            <img src="assets/gameplay-3.svg" alt="Rescue Cat Game - Cat Sanctuary and Outfits" width="300" height="533" loading="lazy">
+            <h3>Cat Sanctuary</h3>
+            <p>Build your safe haven, style your favorite cats, and discover secret breeds.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Prominent Privacy Guarantee Banner -->
+    <section class="privacy-banner-section">
+      <div class="container">
+        <div class="privacy-banner">
+          <div class="privacy-banner-content">
+            <h3>🛡️ Built With Privacy By Design</h3>
+            <p>
+              We firmly believe you shouldn't have to sacrifice your personal data to enjoy great mobile games. <strong>Rescue Cat Game operates strictly locally on your Android device.</strong> We do not ask for your email, we do not require user accounts, and <strong>no data of any user is stored on any server</strong>.
+            </p>
+          </div>
+          <div>
+            <a href="privacy-policy.html" class="btn btn-primary">Read Privacy Policy</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Game Technical Specs Table -->
+    <section class="section" id="specs">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Technical Details</span>
+          <h2 class="section-title">Game Information</h2>
+          <p class="section-subtitle">
+            Quick specifications and compatibility for Android players.
+          </p>
+        </div>
+
+        <div class="specs-grid">
+          <div class="spec-box">
+            <div class="spec-label">Title</div>
+            <div class="spec-value">Rescue Cat Game</div>
+          </div>
+          <div class="spec-box">
+            <div class="spec-label">Platform</div>
+            <div class="spec-value">Android (Google Play)</div>
+          </div>
+          <div class="spec-box">
+            <div class="spec-label">Price</div>
+            <div class="spec-value">100% Free to Play</div>
+          </div>
+          <div class="spec-box">
+            <div class="spec-label">Internet Required</div>
+            <div class="spec-value">No (Offline Ready)</div>
+          </div>
+          <div class="spec-box">
+            <div class="spec-label">Server Data Storage</div>
+            <div class="spec-value">Zero (Device Only)</div>
+          </div>
+          <div class="spec-box">
+            <div class="spec-label">Content Rating</div>
+            <div class="spec-value">Everyone (PEGI 3)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Frequently Asked Questions -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Got Questions?</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-subtitle">
+            Clear answers about gameplay, data handling, and device compatibility.
+          </p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Do you save any user data on your servers?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                <strong>No. Absolutely none.</strong> We do not operate any web servers or databases to store, harvest, or log user data. All game settings, high scores, coins, and level progress are stored exclusively on your local device storage.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Can I play the game completely offline?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Yes! Once downloaded from the Google Play Store, the full game experience runs offline without requiring an active internet connection, WiFi, or mobile data.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Do I need to create an account or sign up?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                No account or sign-up is required. You can launch the game and begin playing immediately without providing your email address, phone number, name, or password.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>How do I delete my game progress?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Since all data is stored 100% locally on your phone, you have complete control. You can reset progress at any time by going to Android Settings &gt; Apps &gt; Rescue Cat Game &gt; Clear Storage, or by uninstalling the app.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Is this game safe for kids?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Yes. Rescue Cat Game is designed for families and players of all ages with zero violent content, friendly artwork, and full compliance with COPPA and Google Play Families policies.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand">
+            <img src="assets/logo.svg" alt="Rescue Cat Game Logo" width="36" height="36">
+            <span>Rescue Cat</span>
+          </div>
+          <p>
+            A fun, physics-based puzzle adventure made with love for casual gamers and cat enthusiasts around the world.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#about">About Game</a></li>
+            <li><a href="#features">Key Features</a></li>
+            <li><a href="#screenshots">Screenshots</a></li>
+            <li><a href="#specs">Specifications</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Legal & Store</h4>
+          <ul>
+            <li><a href="privacy-policy.html">Privacy Policy (Play Store)</a></li>
+            <li><a href="https://play.google.com/store" target="_blank" rel="noopener noreferrer">Google Play Store</a></li>
+            <li><a href="#faq">Privacy &amp; Data FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Support & Contact</h4>
+          <ul>
+            <li><a href="mailto:support@rescuecatgame.com">support@rescuecatgame.com</a></li>
+            <li><a href="#download">Download Game</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear">2026</span> Rescue Cat Game. All rights reserved.</p>
+        <p>
+          <a href="privacy-policy.html">Privacy Policy</a> &bull; 
+          <span>Zero Server Data Collection Guarantee</span>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>

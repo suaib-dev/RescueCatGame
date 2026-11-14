@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" width="360" height="640">
+  <defs>
+    <linearGradient id="screenBg3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E293B" />
+      <stop offset="50%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+  </defs>
+
+  <!-- Phone Mockup Frame -->
+  <rect x="0" y="0" width="360" height="640" rx="36" fill="#0F172A" />
+  <rect x="8" y="8" width="344" height="624" rx="28" fill="url(#screenBg3)" />
+
+  <!-- Notch -->
+  <rect x="130" y="16" width="100" height="18" rx="9" fill="#0F172A" />
+
+  <!-- Header -->
+  <text x="180" y="65" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="20" font-weight="bold">Cat Sanctuary</text>
+  <text x="180" y="85" text-anchor="middle" fill="#94A3B8" font-family="sans-serif" font-size="12">Unlock & Customize Your Rescued Cats</text>
+
+  <!-- Grid of Cats -->
+  <!-- Cat Card 1: Tabby Hero (Unlocked) -->
+  <rect x="30" y="110" width="140" height="170" rx="18" fill="#1E293B" stroke="#10B981" stroke-width="2" />
+  <circle cx="100" cy="170" r="34" fill="#F97316" />
+  <polygon points="80,145 88,130 96,147" fill="#EA580C" />
+  <polygon points="120,145 112,130 104,147" fill="#EA580C" />
+  <ellipse cx="90" cy="168" rx="4" ry="5" fill="#FFF" />
+  <ellipse cx="110" cy="168" rx="4" ry="5" fill="#FFF" />
+  <text x="100" y="235" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="bold">Captain Paws</text>
+  <rect x="60" y="248" width="80" height="20" rx="10" fill="#10B981" />
+  <text x="100" y="262" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="11" font-weight="bold">EQUIPPED</text>
+
+  <!-- Cat Card 2: Royal White Cat (Unlocked) -->
+  <rect x="190" y="110" width="140" height="170" rx="18" fill="#1E293B" stroke="#334155" stroke-width="1.5" />
+  <circle cx="260" cy="170" r="34" fill="#F1F5F9" />
+  <!-- Crown -->
+  <polygon points="250,132 255,124 260,132 265,124 270,132" fill="#F59E0B" />
+  <polygon points="240,145 248,130 256,147" fill="#CBD5E1" />
+  <polygon points="280,145 272,130 264,147" fill="#CBD5E1" />
+  <ellipse cx="250" cy="168" rx="4" ry="5" fill="#0284C7" />
+  <ellipse cx="270" cy="168" rx="4" ry="5" fill="#0284C7" />
+  <text x="260" y="235" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="bold">Princess Luna</text>
+  <rect x="220" y="248" width="80" height="20" rx="10" fill="#3B82F6" />
+  <text x="260" y="262" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="11" font-weight="bold">SELECT</text>
+
+  <!-- Cat Card 3: Ninja Black Cat -->
+  <rect x="30" y="300" width="140" height="170" rx="18" fill="#1E293B" stroke="#334155" stroke-width="1.5" />
+  <circle cx="100" cy="360" r="34" fill="#334155" />
+  <!-- Ninja headband -->
+  <rect x="70" y="348" width="60" height="10" rx="2" fill="#EF4444" />
+  <ellipse cx="90" cy="358" rx="4" ry="5" fill="#FDE047" />
+  <ellipse cx="110" cy="358" rx="4" ry="5" fill="#FDE047" />
+  <text x="100" y="425" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="bold">Shadow Ninja</text>
+  <rect x="60" y="438" width="80" height="20" rx="10" fill="#F59E0B" />
+  <text x="100" y="452" text-anchor="middle" fill="#0F172A" font-family="sans-serif" font-size="11" font-weight="bold">500 COINS</text>
+
+  <!-- Cat Card 4: Mystery Cat (Locked) -->
+  <rect x="190" y="300" width="140" height="170" rx="18" fill="#0F172A" stroke="#334155" stroke-width="1.5" stroke-dasharray="4,4" />
+  <circle cx="260" cy="360" r="34" fill="#1E293B" />
+  <text x="260" y="372" text-anchor="middle" fill="#64748B" font-family="sans-serif" font-size="34" font-weight="bold">?</text>
+  <text x="260" y="425" text-anchor="middle" fill="#94A3B8" font-family="sans-serif" font-size="14" font-weight="bold">Unlock at Lvl 20</text>
+  <rect x="220" y="438" width="80" height="20" rx="10" fill="#334155" />
+  <text x="260" y="452" text-anchor="middle" fill="#94A3B8" font-family="sans-serif" font-size="11" font-weight="bold">LOCKED</text>
+
+  <!-- Bottom Coin Counter Bar -->
+  <rect x="40" y="520" width="280" height="50" rx="25" fill="#1E1B4B" stroke="#6366F1" />
+  <circle cx="75" cy="545" r="16" fill="#F59E0B" />
+  <text x="75" y="551" text-anchor="middle" fill="#78350F" font-family="sans-serif" font-size="14" font-weight="900">$</text>
+  <text x="175" y="552" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="16" font-weight="bold">Total Coins: 1,450</text>
+</svg>
